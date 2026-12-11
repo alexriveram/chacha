@@ -2,7 +2,7 @@
 
 Chacha is a browser-based, real-time multiplayer king-of-the-hill game. Players choose a battlefield and fighter, join one of four teams (North, South, East, or West), and fight to control the center hill until their team reaches 100%.
 
-The public game is available at [chacha.alexzaprivera.chatgpt.site](https://chacha.alexzaprivera.chatgpt.site/).
+**[Play ChaCha](https://thechahagame.alexzaprivera.chatgpt.site/)**
 
 ## Features
 
